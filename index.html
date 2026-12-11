@@ -1,0 +1,171 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Innominate · Selected work 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>/*
+VOICE: quiet, precise studio book; let the renders speak
+IDEA: a printed product monograph, one project per chapter
+PICTURE: each project opens on its own full-bleed render
+COLOUR and TYPE: mid warm grey ground, near-black ink, one brass accent; Inter Tight + Inter
+LAYOUT: chapters stacked; swipeable galleries; spec tables beside the exploded view
+*/
+:root{color-scheme:light dark;--bg:light-dark(#E8E5E0,#171614);--bg2:light-dark(#B6AFA5,#24221F);--ink:light-dark(#1D1C1A,#ECE8E2);--mute:light-dark(#625E58,#A7A29A);--line:light-dark(#CBC6BE,#3A3733);--acc:light-dark(#7E5F31,#C9A46A);--card:light-dark(#F3F0EA,#201E1B)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(44px,7vw,96px);line-height:1}
+h2{font-size:clamp(34px,4.6vw,52px);line-height:1.05}
+h3{font-size:21px;line-height:1.25;margin-bottom:8px}
+p{margin:0 0 14px;max-width:66ch}
+.band{padding:clamp(28px,5vw,80px) max(5vw,16px)}
+.wrap{max-width:1280px;margin:0 auto}
+.mute{color:var(--mute)}
+.lab{font-size:14px;color:var(--mute);font-weight:500;margin-bottom:10px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px 22px;align-items:center;flex-wrap:wrap;padding:12px max(5vw,16px);max-width:none}
+nav b{font-family:"Inter Tight";font-size:19px;margin-right:auto}
+nav a{text-decoration:none;font-size:15px;color:var(--mute);padding:10px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(88vh,820px);background:var(--bg2)}
+.hero .t{padding:clamp(28px,5vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:flex-end;gap:22px}
+.hero img{width:100%;height:100%;object-fit:cover}
+.lead{font-size:clamp(18px,1.6vw,22px);line-height:1.5}
+.idx{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:36px}
+.idx a{text-decoration:none}
+.idx img{aspect-ratio:4/5;object-fit:cover;width:100%;background:var(--bg2);transition:transform .4s}
+.idx a:hover img{transform:scale(1.02)}
+.idx h3{margin-top:14px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 48px}
+.cols>div{border-top:1px solid var(--line);padding-top:18px}
+.note{border-left:3px solid var(--acc);padding-left:16px;color:var(--mute);font-size:16px;margin-top:28px}
+.proj{border-top:1px solid var(--line)}
+.ph{position:relative;background:var(--bg2)}
+.ph img{width:100%;max-height:86vh;object-fit:cover}
+.pt{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px 72px;align-items:end}
+dl.meta{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:10px 18px;margin:0;font-size:16px}
+dl.meta dt{color:var(--mute)}dl.meta dd{margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);margin-top:40px}
+.stats div{padding:22px 20px 0 0}
+.stats b{display:block;font-family:"Inter Tight";font-weight:600;font-size:clamp(30px,3.6vw,48px);letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.stats span{display:block;color:var(--mute);font-size:15px;margin-top:8px}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.gal figure{margin:0;flex:0 0 auto;scroll-snap-align:start}
+.gal img{height:min(62vh,560px);width:auto;max-width:none;background:var(--bg2)}
+.gal figcaption{font-size:14px;color:var(--mute);margin-top:10px;max-width:46ch}
+.gh{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}
+.gb{display:flex;gap:8px}
+.gb button{width:44px;height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.gb button:focus-visible,nav a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.mk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 72px;align-items:start}
+.mk img{width:100%;background:var(--bg2)}
+table{border-collapse:collapse;width:100%}
+td{border-top:1px solid var(--line);padding:12px 0;vertical-align:top;font-size:16px}
+td:first-child{width:8.5em;color:var(--mute);padding-right:14px}
+.next{background:var(--ink);color:var(--bg);padding:22px 24px;margin-top:24px;font-size:16px}
+.next b{display:block;margin-bottom:6px}
+.contact{background:#1D1C1A;color:#ECE8E2}
+.contact .mute{color:#A7A29A}
+.cg{display:flex;flex-wrap:wrap;gap:20px 64px;margin-top:40px;font-size:19px}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+@media(max-width:900px){.idx{grid-template-columns:repeat(3,minmax(0,1fr))}.pt,.mk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{max-height:60vh}.idx{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.gal img{height:auto;width:84vw;max-height:none}nav .wrap{gap:4px 16px}}
+@media(prefers-reduced-motion:reduce){.idx img{transition:none}html{scroll-behavior:auto}}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+</style></head><body>
+<nav><div class="wrap"><b>Innominate</b><a href="#citzn">CITZn</a><a href="#effiong">Effiong</a><a href="#lamp">Cone Table Lamp</a><a href="#ribbon">Ribbon</a><a href="#solaqua">Sol-Aqua Tap</a><a href="#studio">Studio</a><a href="#contact">Contact</a></div></nav>
+<header class="hero"><div class="t"><div class="lab">Innominate · Manchester · Selected work 2026</div><h1>Function first. Made to be made.</h1>
+<p class="lead">Industrial, digital and service design by Daniel Ite. Five self-initiated projects, from a voting machine to a coffee table.</p></div>
+<img src="img/tl_hero.jpg" alt="Cone table lamp, lit, with a phone on its charging pad"></header>
+<section class="band"><div class="wrap"><h2>Five projects, one way of working</h2><div class="idx"><a href="#citzn"><img src="img/cz_hero.jpg" alt="" loading="lazy"><h3>CITZn</h3><div class="mute" style="font-size:15px">Voting technology · Hardware, UX and service</div></a><a href="#effiong"><img src="img/ef_hero.jpg" alt="" loading="lazy"><h3>Effiong</h3><div class="mute" style="font-size:15px">Floor lamp · Lighting and interaction</div></a><a href="#lamp"><img src="img/tl_hero.jpg" alt="" loading="lazy"><h3>Cone Table Lamp</h3><div class="mute" style="font-size:15px">Bedside lamp and charger · Lighting and interaction</div></a><a href="#ribbon"><img src="img/ct_hero.jpg" alt="" loading="lazy"><h3>Ribbon</h3><div class="mute" style="font-size:15px">Coffee table · Furniture</div></a><a href="#solaqua"><img src="img/sa_full.jpg" alt="" loading="lazy"><h3>Sol-Aqua Tap</h3><div class="mute" style="font-size:15px">Water treatment · Humanitarian product</div></a></div></div></section>
+<section class="proj" id="citzn">
+<div class="ph"><img src="img/cz_hero.jpg" alt="CITZn, hero render" loading="eager"></div>
+<div class="band"><div class="wrap">
+ <div class="pt"><div><div class="lab">Project 1 · Voting technology · Hardware, UX and service</div><h1>CITZn</h1><p class="lead" style="margin-top:18px">A paper-first ballot-marking device for Nigerian elections. The paper is the record; the machine is the check.</p></div><dl class="meta"><dt>Disciplines</dt><dd>Service design, UX/UI, accessibility, enclosure CAD</dd><dt>Stage</dt><dd>Version 3, concept. Interactive prototype and CAD</dd><dt>Year</dt><dd>V1 2025 (NTU), V3 Dec 2026</dd><dt>Context</dt><dd>Electoral Act 2026, 16 January 2027 federal election</dd></dl></div>
+ <div class="cols" style="margin-top:56px"><div><div class="lab">Problem</div><h3>Trust, not speed</h3><p>Nigeria accredits voters on BVAS tablets but still marks, counts and records ballots on paper. Poll workers I interviewed described devices freezing mid-queue and results nobody could cross-check. More technology was not automatically more trust.</p></div><div><div class="lab">Origin</div><h3>Where it started</h3><p>Version 1 (my 2025 NTU project) was a kiosk that identified voters and counted the vote itself. 163 people tried its interface remotely through a shared prototype link. Reviewing it against the law and the interviews, it put the machine in charge of the result, which was the wrong way round.</p></div><div><div class="lab">Response</div><h3>The move</h3><p>Version 3 only marks the official paper ballot, in the thumbprint box, with indelible ink. The voter reads the paper before it counts. The hand count stays the legal result; the device tally is an independent cross-check. If the device fails, voting carries on with thumbs.</p></div></div>
+ <div class="stats"><div><b>21</b><span>parties on one screen, in paper order</span></div><div><b>3</b><span>ballots per voter on federal day</span></div><div><b>5</b><span>languages, text and recorded audio</span></div><div><b>90 s</b><span>target per ballot</span></div></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap">
+ <div class="gh"><h2>Selected views</h2><div class="gb"><button aria-label="Previous image" data-d="-1">←</button><button aria-label="Next image" data-d="1">→</button></div></div>
+ <div class="gal" tabindex="0" aria-label="CITZn gallery"><figure><img loading="lazy" src="img/cz_u1.jpg" alt="Mark the paper, count the paper"><figcaption>Mark the paper, count the paper</figcaption></figure><figure><img loading="lazy" src="img/cz_u2.jpg" alt="Nine screens, about 90 seconds a ballot"><figcaption>Nine screens, about 90 seconds a ballot</figcaption></figure><figure><img loading="lazy" src="img/cz_u3.jpg" alt="Same order as the paper, sized to the count"><figcaption>Same order as the paper, sized to the count</figcaption></figure><figure><img loading="lazy" src="img/cz_u4.jpg" alt="The vote counts only after the voter checks the paper"><figcaption>The vote counts only after the voter checks the paper</figcaption></figure><figure><img loading="lazy" src="img/cz_u5.jpg" alt="Audio-tactile mode: a secret ballot without sight"><figcaption>Audio-tactile mode: a secret ballot without sight</figcaption></figure><figure><img loading="lazy" src="img/cz_u6.jpg" alt="Officer: zero before, tally check after"><figcaption>Officer: zero before, tally check after</figcaption></figure><figure><img loading="lazy" src="img/cz_u7.jpg" alt="Design system for a polling unit at noon"><figcaption>Design system for a polling unit at noon</figcaption></figure><figure><img loading="lazy" src="img/cz_open.jpg" alt="Paper out: the voter reads the marked ballot"><figcaption>Paper out: the voter reads the marked ballot</figcaption></figure><figure><img loading="lazy" src="img/cz_key.jpg" alt="Five-key deck with a locator bar"><figcaption>Five-key deck with a locator bar</figcaption></figure><figure><img loading="lazy" src="img/cz_rear.jpg" alt="Officer side"><figcaption>Officer side</figcaption></figure></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap mk">
+ <div><div class="lab">Making it</div><h2 style="margin-bottom:22px">A tray, not a booth</h2><table><tr><td>Form</td><td>Sloped tray with a clip-on privacy hood; packs flat for transport</td></tr><tr><td>Screen</td><td>15.6 in, 1920 × 1080 touch, plus tactile key deck</td></tr><tr><td>Marking</td><td>Inkjet mark inside the thumbprint box, indelible ink</td></tr><tr><td>Secrecy</td><td>Stores totals only, never a voter-to-ballot link</td></tr><tr><td>Fallback</td><td>Device failure never stops voting</td></tr><tr><td>Outputs</td><td>Figma file, clickable prototype, STEP enclosure, 18-page case study</td></tr></table>
+ <div class="next"><b>Stage and next steps</b>Next: test the 90-second target and mark-in-box with poll workers, and validate audio mode with blind and low-vision voters.</div></div>
+ <img loading="lazy" src="img/cz_exp.jpg" alt="CITZn construction">
+</div></div></section><section class="proj" id="effiong">
+<div class="ph"><img src="img/ef_hero.jpg" alt="Effiong, hero render" loading="lazy"></div>
+<div class="band"><div class="wrap">
+ <div class="pt"><div><div class="lab">Project 2 · Floor lamp · Lighting and interaction</div><h1>Effiong</h1><p class="lead" style="margin-top:18px">A floor lamp whose light bar is its control. Tilt it to set the light; tap the brass to switch it.</p></div><dl class="meta"><dt>Disciplines</dt><dd>Industrial design, mechanism, electronics, firmware</dd><dt>Stage</dt><dd>Develop. Prototype-grade CAD and a 9-sheet drawing set</dd><dt>Year</dt><dd>First version 2024 (NTU), redesign Dec 2026</dd><dt>Power</dt><dd>External 24 V Class II supply, no mains in the lamp</dd></dl></div>
+ <div class="cols" style="margin-top:56px"><div><div class="lab">Problem</div><h3>One light for everything</h3><p>In a small flat the evening often runs on one overhead light. A floor lamp that can be both a soft glow and a reading light usually means hunting for a dimmer on a cable or an app.</p></div><div><div class="lab">Origin</div><h3>Where it started</h3><p>Effiong began as my 2024 final-year lamp: a pivoting light bar on a stem. The concept was sound, but a similar side-pin swivel lamp already sells on the high street. To earn its place it had to work differently, not just look different.</p></div><div><div class="lab">Response</div><h3>The move</h3><p>Make the gesture the interface. Upright gives a 12% warm glow washed onto the wall; horizontal gives full task light with some cooler white mixed in. Tap the brass counterweight for on and off; hold it 1.5 s to lock the light while you aim the bar.</p></div></div>
+ <div class="stats"><div><b>12–100%</b><span>light set by tilt angle</span></div><div><b>1.5 s</b><span>hold to lock</span></div><div><b>−4° to 122°</b><span>hard stops in the hinge</span></div><div><b>24 V</b><span>SELV inside the lamp</span></div></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap">
+ <div class="gh"><h2>Selected views</h2><div class="gb"><button aria-label="Previous image" data-d="-1">←</button><button aria-label="Next image" data-d="1">→</button></div></div>
+ <div class="gal" tabindex="0" aria-label="Effiong gallery"><figure><img loading="lazy" src="img/ef_off.jpg" alt="Off: a single line"><figcaption>Off: a single line</figcaption></figure><figure><img loading="lazy" src="img/ef_up.jpg" alt="Upright: 12% warm wall-wash"><figcaption>Upright: 12% warm wall-wash</figcaption></figure><figure><img loading="lazy" src="img/ef_dark.jpg" alt="Tilted: light falls where you read"><figcaption>Tilted: light falls where you read</figcaption></figure><figure><img loading="lazy" src="img/ef_task.jpg" alt="Horizontal: full task light"><figcaption>Horizontal: full task light</figcaption></figure><figure><img loading="lazy" src="img/ef_collar.jpg" alt="Brass collar, also the first bearing"><figcaption>Brass collar, also the first bearing</figcaption></figure><figure><img loading="lazy" src="img/ef_cw.jpg" alt="Brass counterweight: touch to switch"><figcaption>Brass counterweight: touch to switch</figcaption></figure><figure><img loading="lazy" src="img/ef_plug.jpg" alt="Keyed plug, 4 mm hex behind"><figcaption>Keyed plug, 4 mm hex behind</figcaption></figure><figure><img loading="lazy" src="img/ef_exp.jpg" alt="Hinge internals, exploded"><figcaption>Hinge internals, exploded</figcaption></figure></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap mk">
+ <div><div class="lab">Making it</div><h2 style="margin-bottom:22px">Engineered to be quoted</h2><table><tr><td>Pivot</td><td>Pressed pin, brass and acetal bearings, two disc springs, F7/g6 fits</td></tr><tr><td>Friction</td><td>0.2 to 0.4 N·m, adjustable with a 4 mm hex key</td></tr><tr><td>Light</td><td>Target 1,800 lm; 2700 K with up to 30% 4000 K mixed at task angles</td></tr><tr><td>Controls</td><td>Tilt sensor and capacitive brass, ESP32-C3 firmware written</td></tr><tr><td>Base</td><td>Ø260 mm steel, about 6 kg total, low centre of mass</td></tr><tr><td>Make</td><td>Prototype all-CNC; volume concept moves the hub to die-cast zinc</td></tr></table>
+ <div class="next"><b>Stage and next steps</b>Next: machine-shop quotes for the hub, a working prototype, and five-person tests of learnability and glare.</div></div>
+ <img loading="lazy" src="img/ef_sec.jpg" alt="Effiong construction">
+</div></div></section><section class="proj" id="lamp">
+<div class="ph"><img src="img/tl_hero.jpg" alt="Cone Table Lamp, hero render" loading="lazy"></div>
+<div class="band"><div class="wrap">
+ <div class="pt"><div><div class="lab">Project 3 · Bedside lamp and charger · Lighting and interaction</div><h1>Cone Table Lamp</h1><p class="lead" style="margin-top:18px">A bedside lamp and phone charger in one. Put your phone down at night and the light fades out.</p></div><dl class="meta"><dt>Disciplines</dt><dd>Industrial design, interaction, electronics architecture</dd><dt>Stage</dt><dd>Develop. CAD, section and firmware sketch</dd><dt>Year</dt><dd>December 2026</dd><dt>Power</dt><dd>USB-C PD adaptor at the wall, no mains in the object</dd></dl></div>
+ <div class="cols" style="margin-top:56px"><div><div class="lab">Problem</div><h3>Two objects, three actions</h3><p>On most bedside tables a lamp and a charger sit side by side and know nothing about each other. Going to sleep means finding a cable in the dark, plugging in, then reaching for a switch.</p></div><div><div class="lab">Origin</div><h3>Where it started</h3><p>My first version put a mains bulb, a power supply and an inline switch in the base. Checked against real parts, the supply didn&#x27;t fit in an 18 mm base and the margins didn&#x27;t work. The composition was right, so it stayed. The engineering and the reason to exist were redone.</p></div><div><div class="lab">Response</div><h3>The move</h3><p>The phone is the switch. Set it on the cork pad with the light on and the lamp fades to off over five minutes. Touch the ceramic to cancel. Lift the phone in the dark and a 10% glow lights the way for two minutes. In daylight, nothing happens.</p></div></div>
+ <div class="stats"><div><b>5 min</b><span>fade to off when the phone goes down</span></div><div><b>10%</b><span>night glow when it&#x27;s lifted</span></div><div><b>7 W</b><span>2700 K, CRI 90, replaceable LED</span></div><div><b>3.2 kg</b><span>mostly low, in the steel plate</span></div></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap">
+ <div class="gh"><h2>Selected views</h2><div class="gb"><button aria-label="Previous image" data-d="-1">←</button><button aria-label="Next image" data-d="1">→</button></div></div>
+ <div class="gal" tabindex="0" aria-label="Cone Table Lamp gallery"><figure><img loading="lazy" src="img/tl_off.jpg" alt="Off: stoneware, opal glass, steel"><figcaption>Off: stoneware, opal glass, steel</figcaption></figure><figure><img loading="lazy" src="img/tl_night.jpg" alt="Phone down: the light winds down"><figcaption>Phone down: the light winds down</figcaption></figure><figure><img loading="lazy" src="img/tl_pad.jpg" alt="Ø104 mm window keeps the Qi2 field clear"><figcaption>Ø104 mm window keeps the Qi2 field clear</figcaption></figure><figure><img loading="lazy" src="img/tl_side.jpg" alt="Side elevation"><figcaption>Side elevation</figcaption></figure><figure><img loading="lazy" src="img/tl_sec.jpg" alt="Section: the LED faces up inside the opal cap"><figcaption>Section: the LED faces up inside the opal cap</figcaption></figure></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap mk">
+ <div><div class="lab">Making it</div><h2 style="margin-bottom:22px">Each part from the process that suits it</h2><table><tr><td>Base</td><td>4 mm laser-cut steel, powder coated. No tooling</td></tr><tr><td>Body</td><td>Slip-cast stoneware with a copper-foil touch band inside</td></tr><tr><td>Shade</td><td>Mould-blown opal glass on a standard 2¼ in fitter</td></tr><tr><td>Crown</td><td>Turned aluminium, holds glass and LED</td></tr><tr><td>Charging</td><td>Qi2 module under cork, magnetic alignment</td></tr><tr><td>Size</td><td>380 × 140 × 395 mm</td></tr></table>
+ <div class="next"><b>Stage and next steps</b>Next: bedside interviews, a working rig to tune fade timing, and thermal checks under the phone.</div></div>
+ <img loading="lazy" src="img/tl_exp.jpg" alt="Cone Table Lamp construction">
+</div></div></section><section class="proj" id="ribbon">
+<div class="ph"><img src="img/ct_hero.jpg" alt="Ribbon, hero render" loading="lazy"></div>
+<div class="band"><div class="wrap">
+ <div class="pt"><div><div class="lab">Project 4 · Coffee table · Furniture</div><h1>Ribbon</h1><p class="lead" style="margin-top:18px">A coffee table drawn as one walnut band: a cantilevered top on one side, an S-curve into a shelf on the other.</p></div><dl class="meta"><dt>Disciplines</dt><dd>Furniture design, structural checks, CAD, CMF</dd><dt>Stage</dt><dd>Concept, revision A. CAD, drawing and frame model</dd><dt>Year</dt><dd>December 2026</dd><dt>Material</dt><dd>Formed birch and poplar ply, walnut faces</dd></dl></div>
+ <div class="cols" style="margin-top:56px"><div><div class="lab">Problem</div><h3>A line that has to hold a cup</h3><p>The idea was a single continuous band. The question was whether a sculptural line could also be a table people put books, drinks and feet on without it bouncing.</p></div><div><div class="lab">Origin</div><h3>Where it started</h3><p>The first concept was one 3.1 m strip of bent ply. A frame check showed the top cantilever was fine, but the lower shelf hung off 1.4 m of springy band: about 11 mm of deflection against a 2 mm target. It also needed walnut leaf longer than standard stock.</p></div><div><div class="lab">Response</div><h3>The move</h3><p>Two bands, joined where nobody looks. The shelf now turns down and lands on the base, cutting deflection from about 11 mm to 0.2 mm in the model. Each moulding is under 2.1 m, and the gap the foot leaves becomes a magazine slot.</p></div></div>
+ <div class="stats"><div><b>0.2 mm</b><span>shelf deflection in the model, was 11</span></div><div><b>2</b><span>mouldings, each under 2.1 m</span></div><div><b>151 mm</b><span>magazine slot, made by the foot</span></div><div><b>1200 × 600</b><span>footprint in mm</span></div></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap">
+ <div class="gh"><h2>Selected views</h2><div class="gb"><button aria-label="Previous image" data-d="-1">←</button><button aria-label="Next image" data-d="1">→</button></div></div>
+ <div class="gal" tabindex="0" aria-label="Ribbon gallery"><figure><img loading="lazy" src="img/ct_prof.jpg" alt="Profile: one line, two heights"><figcaption>Profile: one line, two heights</figcaption></figure><figure><img loading="lazy" src="img/ct_use.jpg" alt="In use"><figcaption>In use</figcaption></figure><figure><img loading="lazy" src="img/ct_foot.jpg" alt="The shelf foot lands on the base"><figcaption>The shelf foot lands on the base</figcaption></figure><figure><img loading="lazy" src="img/ct_edge.jpg" alt="Layered birch edge eased to R2"><figcaption>Layered birch edge eased to R2</figcaption></figure><figure><img loading="lazy" src="img/ct_top.jpg" alt="From above"><figcaption>From above</figcaption></figure><figure><img loading="lazy" src="img/ct_draw.jpg" alt="Side elevation, revision A"><figcaption>Side elevation, revision A</figcaption></figure></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap mk">
+ <div><div class="lab">Making it</div><h2 style="margin-bottom:22px">Revision A</h2><table><tr><td>Size</td><td>1200 × 600 × 363 mm, about 32 kg</td></tr><tr><td>Band</td><td>26 mm formed laminate, walnut faces book-matched</td></tr><tr><td>Joint</td><td>1:8 glued scarf plus three Ø10 beech dowels</td></tr><tr><td>Model</td><td>Cantilever 2.4 mm and shelf 0.2 mm under 15 kg</td></tr><tr><td>Standards</td><td>BS EN 12521:2023 via BS EN 1730; GPSR; UK Timber Regs; EUDR</td></tr><tr><td>Files</td><td>STEP, STL, side elevation, PDS rev A</td></tr></table>
+ <div class="next"><b>Stage and next steps</b>Next: a 1:5 veneer model, a full-size MDF profile beside a real sofa, and quotes from formed-ply makers.</div></div>
+ <img loading="lazy" src="img/ct_exp.jpg" alt="Ribbon construction">
+</div></div></section><section class="proj" id="solaqua">
+<div class="ph"><img src="img/sa_full.jpg" alt="Sol-Aqua Tap, hero render" loading="lazy"></div>
+<div class="band"><div class="wrap">
+ <div class="pt"><div><div class="lab">Project 5 · Water treatment · Humanitarian product</div><h1>Sol-Aqua Tap</h1><p class="lead" style="margin-top:18px">A filter that screws onto the jerrycan a household already owns and makes water safe as it pours. No power needed.</p></div><dl class="meta"><dt>Disciplines</dt><dd>Research, industrial design, DFM, CMF</dd><dt>Stage</dt><dd>Concept. CAD, renders and PDS</dd><dt>Year</dt><dd>December 2026</dd><dt>Power</dt><dd>None for the core; optional solar-only UV-C module</dd></dl></div>
+ <div class="cols" style="margin-top:56px"><div><div class="lab">Problem</div><h3>A germ problem, not a salt problem</h3><p>2.1 billion people lack safely managed drinking water (WHO/UNICEF JMP, 2025). Most collect fresh water that is contaminated, carry it home in a jerrycan and store it there, where cups and hands can dirty it again.</p></div><div><div class="lab">Origin</div><h3>Where it started</h3><p>My first Sol-Aqua was a bottle that turned seawater into drinking water with a small solar panel. Checked against the physics, it would make about 5 mL a day against a need of about 2.5 L a person. I kept the mission and the name, and started again from the problem.</p></div><div><div class="lab">Response</div><h3>The move</h3><p>Work with the container people already carry. A cradle tips the 20 L jerrycan 12° neck-down; water passes a 0.1 µm hollow-fibre membrane and leaves through a tap, so nothing dips into stored water. Squeeze a bulb to backflush when flow slows.</p></div></div>
+ <div class="stats"><div><b>0</b><span>watts needed for the core filter</span></div><div><b>0.1 µm</b><span>membrane, blocks bacteria and protozoa</span></div><div><b>12°</b><span>cradle tilt for head pressure</span></div><div><b>20 L</b><span>a day: target for five people</span></div></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap">
+ <div class="gh"><h2>Selected views</h2><div class="gb"><button aria-label="Previous image" data-d="-1">←</button><button aria-label="Next image" data-d="1">→</button></div></div>
+ <div class="gal" tabindex="0" aria-label="Sol-Aqua Tap gallery"><figure><img loading="lazy" src="img/sa_core.jpg" alt="Core: no power, no battery"><figcaption>Core: no power, no battery</figcaption></figure><figure><img loading="lazy" src="img/sa_sys.jpg" alt="On its cradle, tap at 140 mm"><figcaption>On its cradle, tap at 140 mm</figcaption></figure><figure><img loading="lazy" src="img/sa_mock.jpg" alt="How it works: in use and in section"><figcaption>How it works: in use and in section</figcaption></figure></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap mk">
+ <div><div class="lab">Making it</div><h2 style="margin-bottom:22px">Few parts, all serviceable</h2><table><tr><td>Collar</td><td>Opaque PP, injection moulded; blocks light so algae can&#x27;t grow</td></tr><tr><td>Membrane</td><td>Bought-in 0.1 µm hollow-fibre cartridge, certified by its maker</td></tr><tr><td>Backflush</td><td>Silicone bulb, no tools or syringe</td></tr><tr><td>Tap</td><td>PP or POM, hands stay out of the water</td></tr><tr><td>UV module</td><td>ASA housing, UV-C LEDs, PTFE bore, solar only</td></tr><tr><td>Claims</td><td>Core: bacteria and protozoa only. Virus protection needs the UV module</td></tr></table>
+ <div class="next"><b>Stage and next steps</b>Next: measure flow at 10°, 15° and 20° tilt, field research with households, and a lab test of the membrane in the collar.</div></div>
+ <img loading="lazy" src="img/sa_exp.jpg" alt="Sol-Aqua Tap construction">
+</div></div></section>
+<section class="band proj" id="studio"><div class="wrap">
+<div class="pt" style="align-items:start"><h2>Innominate is a design studio in Manchester, founded by Daniel Ite in January 2026 as the first company of The Ite Group. We design physical products, the interfaces that run them and the services around them, from first research to a set of files a maker can quote from.</h2><div><div class="lab">Services</div><div class="cols"><div><h3>Product concept development</h3><p class=mute>Research, brief, directions and a chosen concept with the reasons behind it.</p></div><div><h3>CAD and rendering</h3><p class=mute>Production-intent CAD (STEP), drawings and photoreal renders.</p></div><div><h3>UI for connected products</h3><p class=mute>Flows, screens and design systems built with the hardware, not after it.</p></div><div><h3>Design for manufacture reviews</h3><p class=mute>Process, material, tolerance and cost checks before tooling money is spent.</p></div></div></div></div>
+<div class="lab" style="margin-top:56px">How we work</div><div class="cols"><div><h3>Function first</h3><p class=mute>When goals clash, how it works wins over how it looks. Form comes out of function.</p></div><div><h3>Engineered, quiet, warm</h3><p class=mute>Precise details, honest materials, nothing decorative without a reason.</p></div><div><h3>Start from people</h3><p class=mute>Real needs and behaviour come before styling.</p></div><div><h3>Honest about stage</h3><p class=mute>Every project says what has been checked and what has not.</p></div></div>
+<p class="note">The five projects that follow are self-initiated. Each states its stage. None has been user-tested in its current version yet, and structural and engineering figures come from calculation and CAD, not from physical tests.</p></div></section>
+<section class="band contact" id="contact"><div class="wrap"><h1>Have a product that needs to work?</h1>
+<p class="lead mute" style="margin-top:22px">Concept development, CAD and rendering, UI for connected products, and design for manufacture reviews. Small brief or early idea, start with a conversation.</p>
+<div class="cg"><div><div class="mute" style="font-size:14px">Portfolio</div><a href="Innominate_Portfolio_2026_Daniel_Ite.pdf">Download the PDF (32 pages)</a></div><div><div class="mute" style="font-size:14px">Email</div>danieluwemite@gmail.com</div><div><div class="mute" style="font-size:14px">Instagram</div><a href="https://www.instagram.com/innominatedesign/">@innominatedesign</a></div><div><div class="mute" style="font-size:14px">Behance</div><a href="https://www.behance.net/innominate">behance.net/innominate</a></div><div><div class="mute" style="font-size:14px">LinkedIn</div><a href="https://www.linkedin.com/in/daniel-ite">linkedin.com/in/daniel-ite</a></div></div></div></section>
+<footer>© 2026 Innominate, part of The Ite Group. All projects are self-initiated concepts; figures come from calculation and CAD, not physical tests.</footer>
+<script>{
+document.querySelectorAll('.gh').forEach(function(h){const g=h.parentElement.querySelector('.gal');
+h.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){g.scrollBy({left:+b.dataset.d*g.clientWidth*0.8,behavior:'smooth'})})});
+g.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();g.scrollBy({left:(e.key==='ArrowRight'?1:-1)*g.clientWidth*0.8,behavior:'smooth'})}})});
+}</script></body></html>
