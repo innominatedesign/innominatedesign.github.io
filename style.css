@@ -57,6 +57,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--or);outline-offset:
 .seq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .seq figure{margin:0}
 .seq figure.w{grid-column:span 2}
+.seq.tall3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:980px}
 .seq img{width:100%;background:var(--soft)}
 .seq figcaption{display:flex;gap:14px;margin-top:10px;font-size:15px;color:var(--mute)}
 .seq figcaption .m{color:var(--or);flex:none;padding-top:2px}
