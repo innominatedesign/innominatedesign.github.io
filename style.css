@@ -62,6 +62,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--or);outline-offset:
 .op.wide{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
 .op .t{padding:clamp(32px,4vw,64px) max(4vw,16px);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
 .op .im{position:relative;min-height:420px}
+.op .im .vl{position:absolute;left:14px;bottom:12px;z-index:1;color:#fff;font:11px/1.2 "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+@media(max-width:900px){.op .im .vl{position:absolute}}
 .lead{font-size:clamp(20px,1.8vw,26px);line-height:1.35;letter-spacing:-.01em}
 /* sequence */
 .seq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
