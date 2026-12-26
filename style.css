@@ -54,6 +54,7 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--silver);outline-off
 .card.full{grid-column:span 12}
 .card .ph{overflow:hidden;background:var(--soft);aspect-ratio:4/5}
 .card.full .ph{aspect-ratio:21/9}
+.card.pl .ph{aspect-ratio:16/10}
 .card img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .4s}
 .card:hover img{transform:scale(1.02)}
 .card .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px}
@@ -198,7 +199,7 @@ a.nextp:hover h2{color:var(--silver)}
 .btn:hover{background:var(--silver);border-color:var(--silver);color:#0A0A0B}
 /* stages */
 .stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);border-top:1px solid var(--line);padding:40px 0}
-.stage img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--soft)}
+.stage img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--soft)}
 footer{border-top:1px solid var(--line);background:#000;color:var(--ink)}
 footer .wrap{padding-top:clamp(64px,8vw,120px);padding-bottom:40px}
 .cg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:56px}
@@ -235,7 +236,7 @@ footer .wrap{padding-top:clamp(64px,8vw,120px);padding-bottom:40px}
 .ac-tb td:first-child{width:34%;padding-right:24px;color:var(--mute)}.ac-tb td{font-size:17px;line-height:1.5;padding:18px 0}.ac-tb td b{display:block;font-weight:500;color:#F2F3F4;margin-bottom:2px}
 .ac-tb th{text-align:left;font-weight:500;padding:0 24px 14px 0;color:var(--mute)}
 .ac-fit{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
-.ac-dg{background:#FAFAFA;padding:clamp(12px,2vw,28px)}.ac-dg img{width:100%}
+.ac-dg.net{background:#AAA7A1;padding:0}.ac-dg{background:#FAFAFA;padding:clamp(12px,2vw,28px)}.ac-dg img{width:100%}
 .ac-fig{margin:0}.ac-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(16px,2vw,28px);align-items:start}
 .ac-bars{display:grid;gap:22px}
 .ac-bar .l{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:16px;margin-bottom:9px}
